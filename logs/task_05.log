@@ -1,0 +1,11 @@
+[char*] id = 1, this = 0x426bbff890
+[char*] id = 2, this = 0x426bbff860
+[копирование] id = 3, this = 0x426bbff830
+[operator<<] id = 1
+[operator<<] id = 2
+[operator==] id1 = 1 id2 = 2 result = 0
+[operator!=] id1 = 1 id2 = 2 result = 1
+[operator<] id1 = 1 id2 = 2 result = 1
+[строка] id = 4, this = 0x426bbff800
+[operator+] id1 = 1 id2 = 2
+[operator<<] id = 4

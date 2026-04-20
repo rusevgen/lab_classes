@@ -1,0 +1,7 @@
+[char*] id = 1, this = 0x759d1ff8a0
+[перемещение] id = 2, this = 0x1f435445ad0, from id = 1
+[char*] id = 3, this = 0x759d1ff850
+[копирование] id = 4, this = 0x1f435445af8
+[char*] id = 5, this = 0x1f435445b20
+[char*] id = 6, this = 0x759d1ff8d0
+[перемещение] id = 7, this = 0x1f435445b48, from id = 6
